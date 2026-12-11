@@ -70,7 +70,7 @@ class MainActivity : Activity() {
             val edit = EditText(this).apply {
                 setText(value)
                 textSize = 14f
-                singleLine = true
+                isSingleLine = true
                 setPadding(dp(10), dp(7), dp(10), dp(7))
                 background = rounded(Color.WHITE, Color.rgb(203,214,224))
             }
